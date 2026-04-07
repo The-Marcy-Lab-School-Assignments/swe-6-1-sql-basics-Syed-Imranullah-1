@@ -22,7 +22,7 @@ SELECT * FROM books;
 SELECT title, author FROM books;
 
 -- 3. Select the title, author, and rating for all books.
-SELECT title, author, rating;
+SELECT title, author, rating FROM books;
 
 -- ============================================================
 -- Part 2: WHERE — Filtering Data
